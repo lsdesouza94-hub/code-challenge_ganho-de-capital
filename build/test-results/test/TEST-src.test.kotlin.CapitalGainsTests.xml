@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="src.test.kotlin.CapitalGainsTests" tests="8" skipped="0" failures="0" errors="0" timestamp="2025-10-23T01:54:20.009Z" hostname="Leonardos-MacBook-Pro.local" time="0.207">
+  <properties/>
+  <testcase name="case 2 - venda abaixo do limite de isencao()" classname="src.test.kotlin.CapitalGainsTests" time="0.192"/>
+  <testcase name="case 9 - prejuizo compensando lucro posterior()" classname="src.test.kotlin.CapitalGainsTests" time="0.002"/>
+  <testcase name="case 4 - prejuizo total()" classname="src.test.kotlin.CapitalGainsTests" time="0.002"/>
+  <testcase name="case 1 - apenas compras (nenhum imposto)()" classname="src.test.kotlin.CapitalGainsTests" time="0.001"/>
+  <testcase name="case 6 - lucro acima do limite()" classname="src.test.kotlin.CapitalGainsTests" time="0.001"/>
+  <testcase name="case 5 - lucro pequeno isento()" classname="src.test.kotlin.CapitalGainsTests" time="0.001"/>
+  <testcase name="case 7 - sequencia complexa da spec()" classname="src.test.kotlin.CapitalGainsTests" time="0.002"/>
+  <testcase name="case 10 - venda com lucro exatamente no limite()" classname="src.test.kotlin.CapitalGainsTests" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
